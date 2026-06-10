@@ -1,0 +1,14 @@
+{
+  "name": "moon-cal",
+  "version": "1.0.0",
+  "description": "A tiny static site listing upcoming new and full moons with calendar export.",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "devDependencies": {
+    "vite": "^5.4.0"
+  }
+}
